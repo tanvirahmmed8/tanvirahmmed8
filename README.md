@@ -1,4 +1,4 @@
-![Cover](https://repository-images.githubusercontent.com/530346094/17d78f5b-5b87-44b6-bfce-9132bb4500f5)
+![Tanvir Ahmmed](./banner.png)
 
 <h2 align="center">👨‍💻 About Me</h2>
 <div align="center">
